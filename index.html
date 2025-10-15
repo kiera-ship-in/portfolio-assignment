@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Document</title>
+
+  <link rel="stylesheet" href="./assets/css/main.css" />
+  <link rel="stylesheet" href="./assets/css/responsive.css" />
+</head>
+
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="navbar-brand">
+        <a href="#" class="navbar-logo">
+          Kiera
+        </a>
+      </div>
+      <nav class="navbar" id="navbar">
+        <ul class="navbar-menu">
+          <li class="nav-item">
+            <a href="#home" class="nav-link active-link">Home</a>
+            <div class="circle"></div>
+          </li>
+          <li class="nav-item">
+            <a href="#about" class="nav-link">About</a>
+            <div class="circle"></div>
+          </li>
+          <li class="nav-item">
+            <a href="#projects" class="nav-link">Projects</a>
+            <div class="circle"></div>
+          </li>
+          <li class="nav-item">
+            <a href="#contact" class="nav-link">Contact</a>
+            <div class="circle"></div>
+          </li>
+        </ul>
+      </nav>
+      <div class="navbar-toggle" onclick="toggleFunc()">
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+      </div>
+    </header>
+
+    <main class="main-wrapper">
+      <!-- Hero section starts -->
+      <section class="hero-section section" id="home">
+        <div class="hero-box">
+
+          <div class="right">
+            <p class="title">Hello I'm a</p>
+            <h4>Web Developer</h4>
+            <p class="desc">
+              My name is Kiera Zayn Jackson i am an aspiring web developer. I embrace the philosophy of "Learn, Share
+              and Repeat".
+            </p>
+            <div class="button-container">
+              <button class="btn">Hire Me</button><button class="btn">Download CV</button>
+            </div>
+            <div class="social-media-links">
+              <a href="">
+                <img src="./assets/icons/fb.png" alt="facebook" />
+              </a>
+              <a href="">
+                <img src="./assets/icons/linkedin.png" alt="linked-in" />
+
+              </a>
+              <a href="">
+
+                <img src="./assets/icons/whatsapp.png" alt="whatsapp" />
+              </a>
+              <a href="">
+
+                <img src="./assets/icons/github.png" alt="github" />
+              </a>
+            </div>
+          </div>
+          <div class="left">
+            <img src="./assets/images/hero-image.webp" alt="" />
+          </div>
+        </div>
+      </section>
+      <!-- Hero section ends -->
+
+      <!-- About section -->
+      <section class="about-section section" id="about">
+        <div class="about">
+          <h1 class="header-title">About Me</h1>
+          <div class="row">
+            <div class="col">
+              <div class="about-info">
+                <figure class="about-me">
+                  <figcaption>
+                    <img src="./assets/images/hero-image.webp" alt="profile" class="profile" />
+                    <h3>Web Developer</h3>
+                    <p class="about-description">
+                      My name is Kiera Zayn Jackson i am an aspiring web developer. I embrace the philosophy of "Learn,
+                      Share
+                      and Repeat".
+                    </p>
+                  </figcaption>
+                </figure>
+                <button class="about-me-btn">Hire Me</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="skill">
+          <h1 class="header-title">Skills</h1>
+          <div class="skill-box">
+            <div class="skill-info">
+              <span class="title">HTML</span>
+              <div class="skill-progressive-bar">
+                <span class="skill-progress-percent html">
+                  <span class="tooltip">90%</span>
+                </span>
+              </div>
+            </div>
+            <div class="skill-info">
+              <span class="title">CSS</span>
+              <div class="skill-progressive-bar">
+                <span class="skill-progress-percent css">
+                  <span class="tooltip">70%</span>
+                </span>
+              </div>
+            </div>
+            <div class="skill-info">
+              <span class="title">JAVASCRIPT</span>
+              <div class="skill-progressive-bar">
+                <span class="skill-progress-percent javascript">
+                  <span class="tooltip">45%</span>
+                </span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+      <!-- About section ends -->
+      <!-- Projects Sections -->
+      <section class="projects-section section" id="projects">
+        <h1 class="header-title">Projects</h1>
+        <div class="project-container">
+          <div class="project-box">
+
+            <img src="./assets/images/placeholder.png" alt="completed" class="project-image" />
+
+            <div class="project-details">
+              <h4>Ecommerce</h4>
+              <p class="project-description">12+ Finished Projects</p>
+              <div class="stacks-list">
+
+                <button>HTML</button>
+                <button>CSS</button>
+                <button>JAVACSRIPT</button>
+              </div>
+            </div>
+          </div>
+          <div class="project-box">
+
+            <img src="./assets/images/placeholder.png" alt="completed" class="project-image" />
+
+            <div class="project-details">
+              <h4>Ecommerce</h4>
+              <p class="project-description">12+ Finished Projects</p>
+              <div class="stacks-list">
+
+                <button>HTML</button>
+                <button>CSS</button>
+                <button>JAVACSRIPT</button>
+              </div>
+            </div>
+          </div>
+          <div class="project-box">
+
+            <img src="./assets/images/placeholder.png" alt="completed" class="project-image" />
+
+            <div class="project-details">
+              <h4>Ecommerce</h4>
+              <p class="project-description">12+ Finished Projects</p>
+              <div class="stacks-list">
+
+                <button>HTML</button>
+                <button>CSS</button>
+                <button>JAVACSRIPT</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Projects Section ends -->
+      <!-- Contact Section -->
+      <section class="contact-section section" id="contact">
+        <h4>Let's work together</h4>
+        <p>Do you have a project in your mind, contact here me below</p>
+        <div class="contact-container">
+          <div class="contact-details">
+            <div class="contact-me">
+              <p>Get in touch</p>
+              <img src="./assets/icons/arrow-down.png" alt="arrow down" class="arrow-down-icon" />
+            </div>
+            <div class="contact-row">
+              <img src="./assets/icons/email.png" alt="email" class="contact-icon" />
+              <p>someone@example.com</p>
+            </div>
+            <div class="contact-row">
+              <img src="./assets/icons/phone.png" alt="phone" class="contact-icon" />
+              <p>2345678</p>
+            </div>
+          </div>
+          <div class="contact-form">
+            <h1>Contact Me</h1>
+            <form action="">
+              <div class="input-box">
+                <input type="text" class="input-field" title="Name" placeholder="Enter your full name" />
+              </div>
+              <div class="input-box-row">
+                <input type="email" class="input-field" title="Email" placeholder="someone@example.com" />
+
+                <input type="text" class="input-field" title="Subject" placeholder="Enter subject" />
+              </div>
+              <div class="input-box">
+                <textarea name="" id="" title="Message" placeholder="Message area"></textarea>
+              </div>
+              <button type="button" class="form-btn">Submit</button>
+            </form>
+          </div>
+        </div>
+      </section>
+      <!-- Contact section ends -->
+
+      <!-- Footer section -->
+      <footer class="footer">
+        <p>&copy; Copyright &copy;2025. All rights reserved</p>
+      </footer>
+      <!-- Footer ends -->
+    </main>
+  </div>
+  <!-- Mobile navigation -->
+  <div class="mobile-nav-section">
+    <nav class="mobile-navbar">
+      <ul class="mobile-nav-list">
+        <li class="mobile-nav-list-item">
+          <a href="#home" class="mobile-nav-link link-1 active-btn">
+            <img src="./assets/icons/home.png" alt="home" class="icon" />
+          </a>
+        </li>
+        <li class="mobile-nav-list-item">
+          <a href="#about" class="mobile-nav-link link-2">
+            <img src="./assets/icons/about.png" alt="About" class="icon" />
+          </a>
+        </li>
+        <li class="mobile-nav-list-item">
+          <a href="#projects" class="mobile-nav-link link-3">
+            <img src="./assets/icons/project.png" alt="Project" class="icon" />
+          </a>
+        </li>
+        <li class="mobile-nav-list-item">
+          <a href="#contact" class="mobile-nav-link link-4">
+            <img src="./assets/icons/contact.png" alt="Phone" class="icon" />
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+  <!-- Mobile navigation ends -->
+
+  <!-- Scripts -->
+  <script src="./assets/js/script.js"></script>
+</body>
+
+</html>
